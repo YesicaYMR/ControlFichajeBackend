@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0833FD3D-01C0-4680-954C-1ED5DD87A9CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catasa.Infrastructure", "src\Infrastructure\Catasa.Infrastructure.csproj", "{3A4AA0C4-B79C-4FF3-B0ED-3A65E2DC69FD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{2D99A4BF-BF59-412A-BE3A-B3D791E02F80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catasa.Domain", "src\Core\Catasa.Domain\Catasa.Domain.csproj", "{3C59A30F-6726-4E67-AF49-634E2820CAEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catasa.Application", "src\Core\Catasa.Application\Catasa.Application.csproj", "{4A1C32B2-8CA3-4FA8-B707-3F56A535DEC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catasa.Api", "src\Api\Catasa.Api.csproj", "{46D311F1-446E-424C-A499-256B9C30893F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A4AA0C4-B79C-4FF3-B0ED-3A65E2DC69FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A4AA0C4-B79C-4FF3-B0ED-3A65E2DC69FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A4AA0C4-B79C-4FF3-B0ED-3A65E2DC69FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A4AA0C4-B79C-4FF3-B0ED-3A65E2DC69FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C59A30F-6726-4E67-AF49-634E2820CAEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C59A30F-6726-4E67-AF49-634E2820CAEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C59A30F-6726-4E67-AF49-634E2820CAEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C59A30F-6726-4E67-AF49-634E2820CAEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A1C32B2-8CA3-4FA8-B707-3F56A535DEC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A1C32B2-8CA3-4FA8-B707-3F56A535DEC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A1C32B2-8CA3-4FA8-B707-3F56A535DEC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A1C32B2-8CA3-4FA8-B707-3F56A535DEC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46D311F1-446E-424C-A499-256B9C30893F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46D311F1-446E-424C-A499-256B9C30893F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46D311F1-446E-424C-A499-256B9C30893F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46D311F1-446E-424C-A499-256B9C30893F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3A4AA0C4-B79C-4FF3-B0ED-3A65E2DC69FD} = {0833FD3D-01C0-4680-954C-1ED5DD87A9CE}
+		{2D99A4BF-BF59-412A-BE3A-B3D791E02F80} = {0833FD3D-01C0-4680-954C-1ED5DD87A9CE}
+		{3C59A30F-6726-4E67-AF49-634E2820CAEC} = {2D99A4BF-BF59-412A-BE3A-B3D791E02F80}
+		{4A1C32B2-8CA3-4FA8-B707-3F56A535DEC9} = {2D99A4BF-BF59-412A-BE3A-B3D791E02F80}
+		{46D311F1-446E-424C-A499-256B9C30893F} = {0833FD3D-01C0-4680-954C-1ED5DD87A9CE}
+	EndGlobalSection
+EndGlobal

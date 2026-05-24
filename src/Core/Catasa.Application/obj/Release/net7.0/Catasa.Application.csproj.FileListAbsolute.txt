@@ -1,0 +1,17 @@
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\bin\Release\net7.0\Catasa.Application.deps.json
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\bin\Release\net7.0\Catasa.Application.runtimeconfig.json
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\bin\Release\net7.0\Catasa.Application.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\bin\Release\net7.0\Catasa.Application.pdb
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\bin\Release\net7.0\Catasa.Domain.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\bin\Release\net7.0\Catasa.Domain.pdb
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.csproj.AssemblyReference.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.AssemblyInfoInputs.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.AssemblyInfo.cs
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.csproj.CoreCompileInputs.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.csproj.CopyComplete
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\refint\Catasa.Application.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.pdb
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\Catasa.Application.genruntimeconfig.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Application\obj\Release\net7.0\ref\Catasa.Application.dll

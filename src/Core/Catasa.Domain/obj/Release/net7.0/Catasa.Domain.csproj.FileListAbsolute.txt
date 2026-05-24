@@ -1,0 +1,12 @@
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\bin\Release\net7.0\Catasa.Domain.deps.json
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\bin\Release\net7.0\Catasa.Domain.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\bin\Release\net7.0\Catasa.Domain.pdb
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.csproj.AssemblyReference.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.AssemblyInfoInputs.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.AssemblyInfo.cs
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\refint\Catasa.Domain.dll
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\Catasa.Domain.pdb
+C:\Users\Yesica\Desktop\Proyecto\Fichaje\Backend\src\Core\Catasa.Domain\obj\Release\net7.0\ref\Catasa.Domain.dll

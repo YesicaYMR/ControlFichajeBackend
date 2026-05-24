@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Catasa.Api.props" />
+</Project>
